@@ -1,0 +1,22 @@
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# O PowerShell 5.1 precisa do BOM para ler acentos
+[*.ps1]
+charset = utf-8-bom
+end_of_line = crlf
+
+[*.bat]
+end_of_line = crlf
+
+[*.{yml,yaml,json}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
