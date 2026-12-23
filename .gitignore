@@ -1,0 +1,17 @@
+# Dados do computador criados pelo programa
+backup-*.json
+servicos-conhecidos.json
+backup-firewall/
+*.wfw
+
+# Senhas e chaves
+.env
+*.pfx
+*.key
+
+# Sistema e editores
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
+*.tmp
